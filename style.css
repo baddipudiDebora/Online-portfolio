@@ -36,6 +36,9 @@ background-color: burlywood;
 .ui-menu-color-github{
 	background-color: skyblue;
 }
+.ui-menu-color-projects{
+	background-color: mediumseagreen;
+}
 
 .row-table {
     display: table;
